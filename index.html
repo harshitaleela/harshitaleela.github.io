@@ -61,6 +61,7 @@
 
   /* ---------- Left: identity ---------- */
   aside.id { position: sticky; top: 4rem; align-self: start; }
+  .photo { display: block; width: 100%; max-width: 190px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; margin: 0 0 1.4rem; }
   h1 { font-family: var(--display); font-weight: 600; font-size: 2.7rem; line-height: 1.05; margin: 0 0 .9rem; letter-spacing: -.03em; position: relative; }
   .h1-old-stroke-removed {
     content: ""; display: block; width: 150px; height: 12px; margin-top: .55rem;
@@ -114,6 +115,7 @@
   @media (max-width: 860px) {
     .wrap { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; padding-block: 2.5rem 2rem; }
     aside.id { position: static; }
+    .photo { max-width: 150px; }
     nav.toc { display: none; }
     .rows > li { grid-template-columns: minmax(0, 1fr); gap: 0; }
   }
@@ -123,6 +125,7 @@
 <div class="wrap">
 
   <aside class="id">
+    <img class="photo" src="assets/harshita.jpg" alt="Harshita Lila" width="600" height="750">
     <h1>Harshita Lila</h1>
     <p class="role">PhD student<br>Kahlert School of Computing<br>University of Utah</p>
     <p class="motto">You always order a latte. Two baristas, one cup. Sometimes you get an espresso. Now you know how I feel about non-determinism.</p>
